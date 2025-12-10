@@ -1,5 +1,5 @@
 <?php
-require_once "User.php";
+require_once "user.php";
 session_start();
 
 $userObj = new User();
