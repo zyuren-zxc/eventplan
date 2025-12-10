@@ -113,7 +113,7 @@ a.button:hover {
 
 <body>
 <div class="container">
-    <h1>Event Planner</h1>
+    <h1>EventTrack</h1>
     <p>Organize, schedule, and manage your events with ease. Your personal assistant for all your events, meetings, and tasks.</p>
 
     <div class="btn">
