@@ -1,5 +1,5 @@
 <?php
-class User{
+class user{
     private $file="users.json";
     private $users=[];
 
