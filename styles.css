@@ -1,0 +1,189 @@
+/* ======== GLOBAL ======== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #0F4C45;
+
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.55), 
+        rgba(0, 0, 0, 0.55)
+    ),
+    url("https://static.vecteezy.com/system/resources/thumbnails/013/545/853/small_2x/modern-colorful-wavy-line-background-design-wave-curve-abstract-background-for-business-landing-page-flyers-website-banner-and-presentation-vector.jpg") center/cover no-repeat fixed;
+}
+
+.scroll {
+    overflow: hidden;
+}
+
+/* ======== CARD / CONTAINER DESIGN ======== */
+.container, #container, .card {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    padding: 40px;
+    border-radius: 18px;
+
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* ======== HEADER ======== */
+.header {
+    width: 100%;
+    padding: 20px 50px;
+
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(15px);
+    border-bottom: 3px solid #1ABC9C;
+    border-radius: 0;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* HEADER TITLE — pinababa ang size */
+.header-title {
+    font-size: 26px;   /* dati 32px */
+    font-weight: 700;
+    color: white;
+    letter-spacing: 0.8px;
+}
+
+/* Welcome + Logout — pinababa ang size */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-right: 15px;
+}
+
+.header-right span {
+    font-size: 16px;   /* dati 20px */
+    font-weight: 500;
+    color: #eaffff;
+}
+
+/* Divider */
+hr {
+    height: 3px;
+    background-color: #1ABC9C;
+    border: none;
+    margin: 20px 0;
+}
+
+/* LOGIN TITLE */
+.login {
+    font-size: 38px;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    text-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* ======== INPUTS ======== */
+label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.25);
+    color: #0F4C45;
+    font-size: 16px;
+
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1ABC9C;
+    background: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 0 6px #1ABC9C;
+}
+
+/* ======== BUTTONS ======== */
+.btn-login, .btn, .d-btn, .breg {
+    display: inline-block;
+    padding: 12px;
+
+    background: linear-gradient(135deg, #1ABC9C, #0F4C45);
+    color: white;
+
+    font-size: 17px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+
+    border-radius: 10px;
+    border: none;
+
+    transition: all 0.25s ease;
+}
+
+/* LOGOUT BUTTON */
+.header .btn {
+    width: auto;
+    padding: 8px 16px; /* MAS MALIT NA BUTTON */
+    font-size: 16px;   /* dati 18px */
+    font-weight: 600;
+
+    background: #1ABC9C;
+    color: white !important;
+    border: 2px solid #0F4C45;
+
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+
+    transition: 0.25s ease;
+}
+
+.header .btn:hover {
+    background: #0F4C45;
+    color: white !important;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    transform: translateY(-2px);
+}
+
+/* Small buttons */
+.btn, .d-btn {
+    width: auto;
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+
+/* ======== MESSAGE BOXES ======== */
+.message {
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.message.error {
+    background-color: rgba(255, 82, 82, 0.25);
+    color: #ffdddd;
+    border: 1px solid rgba(255, 112, 112, 0.4);
+}
+
+.message.success {
+    background-color: rgba(50, 255, 180, 0.25);
+    color: #eaffe7;
+    border: 1px solid rgba(50, 255, 180, 0.4);
+}
